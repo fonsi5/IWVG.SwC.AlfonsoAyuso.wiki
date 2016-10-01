@@ -4,7 +4,7 @@
 Se desea crear el metodo last() en la Clase DecimallCollection.
 
 Este método deverá devolver el último elemento de la colección, en caso de que la colección este vacía devolverá 0.
-También se deberá programar el test del nuevo método. 
+También se deberá programar el test del nuevo método en DecimalCollectionTest. 
 
 Procedimiento:
 
