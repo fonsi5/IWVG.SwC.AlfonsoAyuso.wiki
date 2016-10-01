@@ -20,9 +20,9 @@ También están desarrolladas los ficheros de test de cada una de ellas.
  
 Sobre esta base se deberán incluir las siguientes mejoras:
 
-* **[Feature#01](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%2301#feature-01)** Crear el método last() en la clase DecimalCollection.
-* **[Feature#02](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%2302#feature-02)** Crear el método mayus() en la clase User.
-* **[Feature#03](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%2303#feature-03)** Crear los métodos SetX() y SetY() en la clase Point.
+* **[Feature#01](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%2301#feature-1)** Crear el método last() en la clase DecimalCollection.
+* **[Feature#02](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%2302#feature-2)** Crear el método mayus() en la clase User.
+* **[Feature#03](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%2303#feature-3)** Crear los métodos SetX() y SetY() en la clase Point.
    
    Mejoras robre la clase Fraction:
    * **Feature 4.0** Crear el metodo isPropia().
