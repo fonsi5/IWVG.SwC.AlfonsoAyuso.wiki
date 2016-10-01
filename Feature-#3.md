@@ -4,7 +4,7 @@
 Se desean crear los métodos **getX(int x)** y **setY(int y)** en la Clase Point.
 
 Estos métodos deverán modificar los atributos de la clase actualizando su valor por el pasado por parametro.
-También se deberá programar los test del los nuevos métodos. 
+También se deberá programar los test del los nuevos métodos en PointTest. 
 
 Procedimiento:
 
