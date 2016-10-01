@@ -1,0 +1,32 @@
+# Práctica SwColaborativo
+### Máster en Ingeniería Web: Visión general
+***
+### Equipo de trabajo:
+
+* Arquitecto: Alfonso Ayuso Guzman.
+
+* Programadores: Tielin Jiang, Fernando Sousa, Eduardo Franco
+
+***
+### Descripción del entorno del proyecto
+***
+Partimos de un proyecto ya desarrollado y estable al que debemos incluir nuevas funcionalidades.
+En la actualidad, el proyecto consta de cuatro clases:
+* Point, maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
+* User, almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
+* DecimalCollection, maneja una colección de valores decimales de tipo double
+* Fraction, maneja fracciones matemáticas
+También están desarrolladas los ficheros de test de cada una de ellas.
+ 
+Sobre esta base se deberán incluir las siguientes mejoras:
+
+* **Feature 1.0** Crear el método last() en la clase DecimalCollection.
+* **Feature 2.0** Crear el método mayus() en la clase User.
+* **Feature 3.0** Crear los métodos SetX() y SetY() en la clase Point.
+   
+   Mejoras robre la clase Fraction:
+   * **Feature 4.0** Crear el metodo isPropia().
+   * **Feature 4.1** Crear el metodo sum().
+   * **Feature 4.2** Crear el metodo isEquivalente().
+
+
