@@ -26,7 +26,7 @@ Sobre esta base se deberán incluir las siguientes mejoras:
    
    Mejoras robre la clase Fraction:
    * **[Feature#4.0](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.0)** Crear el metodo isPropia().
-   * **Feature 4.1** Crear el metodo sum().
-   * **Feature 4.2** Crear el metodo isEquivalente().
+   * **[Feature#4.1](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.1)** Crear el metodo sum().
+   * **[Feature#4.2](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.2)** Crear el metodo isEquivalente().
 
 
