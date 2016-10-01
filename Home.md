@@ -25,6 +25,6 @@ Sobre esta base se deberán incluir las siguientes mejoras:
 * **[Feature#03](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%233#feature-3)** Crear los métodos SetX() y SetY() en la clase Point.
    
    Mejoras robre la clase Fraction:
-   * **[Feature#4.0](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.0)** Crear el metodo isPropia().
-   * **[Feature#4.1](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.1)** Crear el metodo sum().
-   * **[Feature#4.2](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.2)** Crear el metodo isEquivalente().
+   * **[Feature#4.0](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.0)** Crear el método isPropia().
+   * **[Feature#4.1](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.1)** Crear el método sum().
+   * **[Feature#4.2](https://github.com/fonsi5/IWVG.SwC.AlfonsoAyuso/wiki/Feature-%234.2)** Crear el método isEquivalente().
