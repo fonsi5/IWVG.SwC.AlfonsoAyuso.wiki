@@ -10,6 +10,6 @@ Procedimiento:
 
 * Se deberá crear una rama Feature#03 sobre la rama develop.
 * Trabajar sobre la rama Feature#03
-* Cuando se pruebe la mejora y pase los test hacer un merge de la rama Feature#03 develop forzando la creación de un commit para poder seguir el rastro de las ramas.
+* Cuando se pruebe la mejora y pase los test hacer un merge de la rama Feature#03 en develop forzando la creación de un commit para poder seguir el rastro de las ramas.
 
 ***
